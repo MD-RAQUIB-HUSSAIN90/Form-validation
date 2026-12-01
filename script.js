@@ -33,7 +33,7 @@ form.addEventListener("submit", (e) => {
   }
   if (!passwordAns) {
     small[2].style.display = "initial";
-    small[2].textContent = "Please enter a password";
+    small[2].textContent = "Please enter a password   Password should be like(Raquib@123)";
     isValid = false;
   } else {
     small[2].style.display = "none";
